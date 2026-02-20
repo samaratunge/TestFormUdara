@@ -19,7 +19,10 @@ namespace TestFormUdara
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            int no1 = Convert.ToInt32(textBox1.Text);
+            int no2 = Convert.ToInt32(textBox2.Text);
+            int tot = no1 + no2;
+            textBox3.Text = tot.ToString();
         }
     }
 }
